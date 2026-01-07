@@ -1,0 +1,47 @@
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 500px;
+    margin: auto;
+}
+
+.battery {
+    width: 80%;
+    border: 5px black solid;
+    height: 50px;
+    position: relative;
+}
+
+.battery::after {
+    content: "";
+    position: absolute;
+    right: -25px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 20px;
+    height: 30px;
+    background-color: black;
+}
+
+.progress {
+    height: 100%;
+}
+
+.low {
+    background-color: red;
+    height: inherit;
+    width: 25%;
+}
+
+.medium {
+    background-color: yellow;
+    height: inherit;
+    width: 50%;
+}
+
+.full {
+    background-color: green;
+    height: inherit;
+    width: 100%;
+}
